@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-uvwqt%so3+g7q*$5%@0g97=z^ul4zg%+i63zjeb3azrkqoc*0f
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['*', 'https://sadi04.pythonanywhere.com/api/']
 
 
 # Application definition
